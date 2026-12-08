@@ -6,6 +6,41 @@ command line for details.
 
 ## [Unreleased]
 
+## 17.6
+
+### 17.6.0 - 2026-12-08
+
+17.5.1 fixes some bugs in the new OIDC Authenticator.
+and
+
+```{important}
+This release addresses one moderate vulnerability affecting
+OIDC, Google, and Auth0, only when `allow_all` is True,  [GHSA-6rxj-xhrq-cww6]
+```
+
+The advisory will be published 7 days after release (2026-12-15).
+
+[GHSA-6rxj-xhrq-cww6]: https://github.com/jupyterhub/oauthenticator/security/advisories/GHSA-6rxj-xhrq-cww6
+
+([full changelog](https://github.com/jupyterhub/oauthenticator/compare/17.5.0...17.6.0))
+
+#### New features added
+
+- Use one OAuth state cookie per login attempt [#848](https://github.com/jupyterhub/oauthenticator/pull/848) ([@MaicoTimmerman](https://github.com/MaicoTimmerman), [@minrk](https://github.com/minrk))
+
+#### Enhancements made
+
+- oidc: put provider on button by default [#850](https://github.com/jupyterhub/oauthenticator/pull/850) ([@minrk](https://github.com/minrk))
+
+#### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/jupyterhub/oauthenticator/graphs/contributors?from=2026-11-09&to=2026-12-08&type=c))
+
+@MaicoTimmerman ([activity](https://github.com/search?q=repo%3Ajupyterhub%2Foauthenticator+involves%3AMaicoTimmerman+updated%3A2026-11-09..2026-12-08&type=Issues)) | @minrk ([activity](https://github.com/search?q=repo%3Ajupyterhub%2Foauthenticator+involves%3Aminrk+updated%3A2026-11-09..2026-12-08&type=Issues))
+
 ## 17.5
 
 ### 17.5.0 - 2026-11-06
