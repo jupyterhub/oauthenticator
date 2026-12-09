@@ -10,8 +10,8 @@ command line for details.
 
 ### 17.6.0 - 2026-12-08
 
-17.5.1 fixes some bugs in the new OIDC Authenticator.
-and
+17.5.1 fixes some small bugs in the new OIDC Authenticator
+and one security vulnerability.
 
 ```{important}
 This release addresses one moderate vulnerability affecting
